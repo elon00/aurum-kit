@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms aurum_kit_reentrancy_blocked
+#print axioms aurum_kit_underpaid_rejected
+#print axioms aurum_kit_zero_owner_rejected
+#print axioms aurum_kit_mint_preserves_cap
+#print axioms aurum_kit_mint_conserves_supply_diff
+end LeanVerify
